@@ -122,8 +122,6 @@ const wisdomFox = {
   </tr>
 </table>
 
-<sub>22 SVGs are from Skill Icons; the other four are from Simple Icons. <a href="assets/tech-arsenal/ASSET-SOURCES.md">Sources, licenses, and brand notes</a>.</sub>
-
 <!-- ## ♥️✨ Coding & Chilling
 
 <div align="center">
