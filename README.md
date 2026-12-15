@@ -69,40 +69,60 @@ const wisdomFox = {
   <tr>
     <td valign="top" width="25%" align="center">
       <h3>💻 Languages &amp; Markup</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,typescript&perline=4" alt="HTML, CSS, JavaScript, TypeScript" />
+      <img src="assets/tech-arsenal/html5.svg" width="44" alt="HTML5" />
+      <img src="assets/tech-arsenal/css3.svg" width="44" alt="CSS3" />
+      <img src="assets/tech-arsenal/javascript.svg" width="44" alt="JavaScript" />
+      <img src="assets/tech-arsenal/typescript.svg" width="44" alt="TypeScript" />
     </td>
     <td valign="top" width="25%" align="center">
       <h3>🎨 Frontend &amp; UI</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=react,bootstrap,materialui,tailwindcss&perline=4" alt="React, Bootstrap, MUI, Tailwind" />
+      <img src="assets/tech-arsenal/react.svg" width="44" alt="React" />
+      <img src="assets/tech-arsenal/bootstrap.svg" width="44" alt="Bootstrap" />
+      <img src="assets/tech-arsenal/material-ui.svg" width="44" alt="Material UI" />
+      <img src="assets/tech-arsenal/tailwind-css.svg" width="44" alt="Tailwind CSS" />
     </td>
     <td valign="top" width="25%" align="center">
       <h3>⚡ Backend &amp; APIs</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=expressjs,wordpress,postman&perline=3" alt="Express, WordPress, Postman" />
+      <img src="assets/tech-arsenal/express.svg" width="44" alt="Express" />
+      <img src="assets/tech-arsenal/wordpress.svg" width="44" alt="WordPress" />
+      <img src="assets/tech-arsenal/postman.svg" width="44" alt="Postman" />
     </td>
     <td valign="top" width="25%" align="center">
       <h3>☁️ Cloud &amp; Databases</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=azure,gcp,mongodb,postgresql&perline=4" alt="Azure, GCP, MongoDB, PostgreSQL" />
+      <img src="assets/tech-arsenal/azure.svg" width="44" alt="Microsoft Azure" />
+      <img src="assets/tech-arsenal/google-cloud.svg" width="44" alt="Google Cloud" />
+      <img src="assets/tech-arsenal/mongodb.svg" width="44" alt="MongoDB" />
+      <img src="assets/tech-arsenal/postgresql.svg" width="44" alt="PostgreSQL" />
     </td>
   </tr>
   <tr>
     <td valign="top" width="25%" align="center">
       <h3>🔄 Source Control &amp; CI/CD</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,githubactions&perline=3" alt="Git, GitHub, GitHub Actions" />
+      <img src="assets/tech-arsenal/git.svg" width="44" alt="Git" />
+      <img src="assets/tech-arsenal/github.svg" width="44" alt="GitHub" />
+      <img src="assets/tech-arsenal/github-actions.svg" width="44" alt="GitHub Actions" />
     </td>
     <td valign="top" width="25%" align="center">
       <h3>📦 Containers &amp; OS</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,linux&perline=3" alt="Docker, Kubernetes, Linux" />
+      <img src="assets/tech-arsenal/docker.svg" width="44" alt="Docker" />
+      <img src="assets/tech-arsenal/kubernetes.svg" width="44" alt="Kubernetes" />
+      <img src="assets/tech-arsenal/linux.svg" width="44" alt="Linux" />
     </td>
     <td valign="top" width="25%" align="center">
       <h3>🤖 AI Developer Tools</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,githubcopilot&perline=2" alt="Claude, GitHub Copilot" />
+      <img src="assets/tech-arsenal/claude.svg" width="44" alt="Claude" />
+      <img src="assets/tech-arsenal/github-copilot.svg" width="44" alt="GitHub Copilot" />
     </td>
     <td valign="top" width="25%" align="center">
       <h3>🧩 Product &amp; Collaboration</h3>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=figma,confluence,jira&perline=3" alt="Figma, Confluence, Jira" />
+      <img src="assets/tech-arsenal/figma.svg" width="44" alt="Figma" />
+      <img src="assets/tech-arsenal/confluence.svg" width="44" alt="Confluence" />
+      <img src="assets/tech-arsenal/jira.svg" width="44" alt="Jira" />
     </td>
   </tr>
 </table>
+
+<sub>22 SVGs are from Skill Icons; the other four are from Simple Icons. <a href="assets/tech-arsenal/ASSET-SOURCES.md">Sources, licenses, and brand notes</a>.</sub>
 
 <!-- ## ♥️✨ Coding & Chilling
 
