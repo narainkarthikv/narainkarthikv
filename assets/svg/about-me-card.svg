@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="about-title about-desc">
+  <title id="about-title">Chibi hacker thinking about creative topics</title>
+  <desc id="about-desc">A hooded chibi developer wearing wired earbuds types at a laptop while glowing thought dots lead to a cloud cycling through AI, Cloud, Games, Movies, Songs, and Books, with a Luffy action figure on the right side of the desk, a steaming coffee cup on the left, and a wagging puppy at the bottom left.</desc>
+
+  <defs>
+    <linearGradient id="about-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1324"/>
+      <stop offset=".55" stop-color="#070D1B"/>
+      <stop offset="1" stop-color="#040812"/>
+    </linearGradient>
+
+    <linearGradient id="about-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#1E293B" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#00B9FF" stop-opacity=".45"/>
+    </linearGradient>
+
+    <linearGradient id="about-signal" x1="0" x2="1">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#3B82F6" stop-opacity=".8"/>
+      <stop offset=".75" stop-color="#00B9FF" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="about-screen-aura" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00B9FF" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#00B9FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="about-cloud-aura" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="about-aurora" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity=".18"/>
+      <stop offset=".6" stop-color="#1D4ED8" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#070D1B" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="about-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".75" fill="#93C5FD" fill-opacity=".13"/>
+      <circle cx="13" cy="13" r=".55" fill="#7DD3FC" fill-opacity=".075"/>
+    </pattern>
+
+    <clipPath id="about-card-clip">
+      <rect x="6" y="6" width="348" height="228" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card shell -->
+  <g clip-path="url(#about-card-clip)">
+    <rect x="6" y="6" width="348" height="228" rx="18" fill="url(#about-bg)"/>
+    <rect x="6" y="6" width="348" height="228" rx="18" fill="url(#about-dots)"/>
+    <path d="M-10 202C80 166 170 222 260 188C305 171 340 182 370 170" fill="none" stroke="#38BDF8" stroke-width=".9" opacity=".06"/>
+
+    <!-- Soft ambient aurora lighting (no horizontal scan sweep) -->
+    <ellipse cx="154" cy="128" rx="132" ry="108" fill="url(#about-aurora)">
+      <animate attributeName="opacity" values=".7;1;.7" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="7.5s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="304" cy="60" r="64" fill="url(#about-cloud-aura)"/>
+
+    <!-- Subtle top highlight bar & corner reticles -->
+    <path d="M40 7h150" stroke="url(#about-signal)" stroke-width="1.4" opacity=".65"/>
+    <g fill="none" stroke="#3B82F6" stroke-width="1.2" opacity=".35" stroke-linecap="round">
+      <path d="M18 26v-6h6M342 26v-6h-6M18 214v6h6M342 214v6h-6"/>
+    </g>
+
+    <!-- Ambient glitch signal dashes -->
+    <g id="about-bg-pulses" fill="none" stroke-linecap="square">
+      <g stroke="#3B82F6" stroke-width=".8">
+        <path d="M22 42h72" stroke-dasharray="0 8 6 14 10 34" opacity=".28">
+          <animate attributeName="stroke-dashoffset" values="72;48;48;0" keyTimes="0;.32;.38;1" dur="3.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".08;.48;.12;.28" keyTimes="0;.28;.36;1" dur="3.4s" repeatCount="indefinite"/>
+        </path>
+        <path d="M30 54h52" stroke-dasharray="0 22 10 20" opacity=".2">
+          <animate attributeName="stroke-dashoffset" values="52;52;18;0" keyTimes="0;.3;.34;1" dur="2.9s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".04;.36;.1;.2" keyTimes="0;.3;.35;1" dur="2.9s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <g stroke="#60A5FA" stroke-width=".75">
+        <path d="M266 172h68" stroke-dasharray="0 16 8 14 8 22" opacity=".22">
+          <animate attributeName="stroke-dashoffset" values="68;44;44;0" keyTimes="0;.24;.29;1" dur="3.5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".04;.42;.12;.22" keyTimes="0;.24;.29;1" dur="3.5s" repeatCount="indefinite"/>
+        </path>
+        <path d="M276 184h54" stroke-dasharray="0 28 10 16" opacity=".18">
+          <animate attributeName="stroke-dashoffset" values="54;54;15;0" keyTimes="0;.3;.35;1" dur="2.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".04;.34;.1;.18" keyTimes="0;.3;.35;1" dur="2.8s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+
+    <!-- Bottom animated baseline -->
+    <path d="M24 219h312" stroke="#3B82F6" stroke-width="1" stroke-dasharray="2 9" opacity=".48">
+      <animate attributeName="stroke-dashoffset" values="0;-44" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Cozy workspace wall pegboard & tiny shelf backdrop (replaces circular radar) -->
+    <g id="about-wall-backdrop" opacity=".9">
+      <!-- Soft pegboard rectangle behind desk -->
+      <rect x="64" y="42" width="176" height="114" rx="12" fill="#0E192F" fill-opacity=".55" stroke="#1E3A5F" stroke-width="1"/>
+      <!-- Subtle pegboard holes grid -->
+      <g fill="#60A5FA" opacity=".18">
+        <circle cx="80" cy="58" r="1"/><circle cx="96" cy="58" r="1"/><circle cx="112" cy="58" r="1"/><circle cx="128" cy="58" r="1"/>
+        <circle cx="80" cy="74" r="1"/><circle cx="96" cy="74" r="1"/><circle cx="112" cy="74" r="1"/><circle cx="128" cy="74" r="1"/>
+        <circle cx="192" cy="58" r="1"/><circle cx="208" cy="58" r="1"/><circle cx="224" cy="58" r="1"/>
+        <circle cx="192" cy="74" r="1"/><circle cx="208" cy="74" r="1"/><circle cx="224" cy="74" r="1"/>
+      </g>
+      <!-- Tiny floating shelf with mini framed print & succulent on upper-left wall -->
+      <rect x="74" y="92" width="38" height="3" rx="1.5" fill="#334155"/>
+      <rect x="79" y="64" width="16" height="24" rx="2" fill="#0A1324" stroke="#60A5FA" stroke-width="1" opacity=".75"/>
+      <path d="M82 81l4-5 3 3 4-6" fill="none" stroke="#38BDF8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+      <path d="M99 84h8l-1 8h-6z" fill="#7C4A2D" opacity=".8"/>
+      <path d="M103 84v-5M101 81c-2-1-2-3 0-4M105 82c2-1 2-3 0-4" fill="none" stroke="#34D399" stroke-width="1.3" stroke-linecap="round" opacity=".8"/>
+      <!-- Warm gentle desk-lamp glow cone drifting softly behind laptop -->
+      <path d="M166 42L108 162h116z" fill="#60A5FA" opacity=".04">
+        <animate attributeName="opacity" values=".025;.065;.025" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Laptop screen glow aura -->
+    <ellipse cx="144" cy="144" rx="48" ry="22" fill="url(#about-screen-aura)">
+      <animate attributeName="opacity" values=".55;.95;.55" dur="2.6s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- ==================== CHIBI HACKER + DESK + LUFFY ==================== -->
+    <g transform="matrix(.84 0 0 .84 -745 14)">
+      <g id="about-chibi-hacker" aria-label="Chibi hacker wearing wired earbuds, sitting at a desk, typing on a laptop">
+        <g transform="translate(7 0)">
+          <!-- Ground shadow -->
+          <ellipse cx="1080" cy="226" rx="105" ry="7" fill="#020617" opacity=".42"/>
+
+          <!-- Subtle breathing bob for torso & head -->
+          <g>
+            <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.4;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="2.8s" repeatCount="indefinite"/>
+
+            <!-- Neck -->
+            <path d="M1065 112c8 6 22 6 30 0l5 18h-40z" fill="#c9a58c" stroke="#3B82F6" stroke-width="1.5"/>
+
+            <!-- Head with gentle attentive tilt & blink/happy-eye cycle -->
+            <g id="about-head">
+              <animateTransform attributeName="transform" type="rotate" values="-1.5 1080 112;1.8 1080 112;-1.5 1080 112" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.4s" repeatCount="indefinite"/>
+
+              <g transform="translate(0 -9)">
+                <path d="M1034 104C1025 61 1044 35 1081 31c39 0 58 28 48 73l-9 23h-77z" fill="#0F172A" stroke="#60A5FA" stroke-width="2"/>
+                <path d="M1043 65c8-29 60-38 81-8l13 13c-32-8-61-7-103 3z" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
+                <path d="M1040 69c28-10 69-13 105-2l-2 8c-35-5-68-3-103 4z" fill="#020617" stroke="#3B82F6" stroke-width="1.5" opacity=".84"/>
+
+                <!-- Face -->
+                <path d="M1048 76c12-12 55-14 68 0l5 29c-4 17-16 26-38 26-23 0-35-12-39-27z" fill="#c9a58c" stroke="#3B82F6" stroke-width="1.5"/>
+
+                <!-- Soft rosy cheeks -->
+                <ellipse cx="1057" cy="110" rx="6" ry="3.2" fill="#FB7185" opacity=".28"/>
+                <ellipse cx="1107" cy="110" rx="6" ry="3.2" fill="#FB7185" opacity=".28"/>
+
+                <!-- Open sparkling eyes -->
+                <g opacity="1">
+                  <ellipse cx="1062" cy="99" rx="4.4" ry="5.1" fill="#020617"/>
+                  <ellipse cx="1100" cy="99" rx="4.4" ry="5.1" fill="#020617"/>
+                  <circle cx="1063.6" cy="97.2" r="1.6" fill="#F8FAFC"/>
+                  <circle cx="1101.6" cy="97.2" r="1.6" fill="#F8FAFC"/>
+                  <circle cx="1060.6" cy="101.2" r=".9" fill="#93C5FD"/>
+                  <circle cx="1098.6" cy="101.2" r=".9" fill="#93C5FD"/>
+                  <animate attributeName="opacity" values="1;0;1;0;1;1" keyTimes="0;.4;.44;.72;.88;1" calcMode="discrete" dur="5.2s" repeatCount="indefinite"/>
+                </g>
+
+                <!-- Happy focused closed eyes (^ ^) -->
+                <g opacity="0" fill="none" stroke="#020617" stroke-width="3.4" stroke-linecap="round">
+                  <path d="M1055 100q7-6 14 0m24 0q7-6 14 0"/>
+                  <animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;.4;.44;.72;.88;1" calcMode="discrete" dur="5.2s" repeatCount="indefinite"/>
+                </g>
+
+                <!-- Smile -->
+                <path d="M1073 118q9 6.5 18 0" fill="none" stroke="#020617" stroke-width="2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Wired earbuds -->
+              <ellipse cx="1038" cy="78" rx="6" ry="9" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+              <ellipse cx="1124" cy="78" rx="6" ry="9" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+              <path d="M1038 73v8m-2-5v5m86-8v8m2-5v5" stroke="#F8FAFC" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+              <path d="M1038 87c1 12-2 19-10 25-8 6-12 12-12 23v16" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M1038 87c1 12-2 19-10 25-8 6-12 12-12 23v16" fill="none" stroke="#60A5FA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/>
+            </g>
+
+            <!-- Torso & Hoodie -->
+            <path d="M1045 128c20-11 53-12 73 0l18 44h-108z" fill="#0F172A" stroke="#60A5FA" stroke-width="2"/>
+            <path d="M1052 129l28 22 29-22 11 39h-82z" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+            <path d="M1080 151v16m-11-16 11 9 12-9" fill="none" stroke="#3B82F6" stroke-width="2" opacity=".75"/>
+
+            <!-- Left typing arm (subtle alternating keystroke motion) -->
+            <g>
+              <path d="M1050 140c-8 7-14 14-17 22l7 4" fill="none" stroke="#60A5FA" stroke-width="17" stroke-linecap="round"/>
+              <path d="M1050 140c-8 7-14 14-17 22l7 4" fill="none" stroke="#1E293B" stroke-width="11" stroke-linecap="round"/>
+              <animateTransform attributeName="transform" type="rotate" values="0 1050 140;-1.2 1050 140;1 1050 140;0 1050 140" keyTimes="0;.35;.7;1" dur=".52s" repeatCount="indefinite"/>
+            </g>
+
+            <!-- Right typing arm -->
+            <g id="about-typing-arm">
+              <path d="M1118 139c-5 7-11 12-18 17l-7 10" fill="none" stroke="#60A5FA" stroke-width="24" stroke-linecap="round"/>
+              <path d="M1118 139c-5 7-11 12-18 17l-7 10" fill="none" stroke="#1E293B" stroke-width="17" stroke-linecap="round"/>
+              <path d="M1088 163q5-4 9 0l6 4q2 2 0 4l-4 1q-6-2-11-5z" fill="#c9a58c" stroke="#60A5FA" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M1090 164l3 4m3-5 3 5m3-4 3 4" fill="none" stroke="#F8FAFC" stroke-width="1.2" stroke-linecap="round" opacity=".82"/>
+              <animateTransform attributeName="transform" type="rotate" values="0 1118 139;1.3 1118 139;-1.1 1118 139;0 1118 139" keyTimes="0;.3;.65;1" dur=".42s" repeatCount="indefinite"/>
+            </g>
+          </g>
+
+          <!-- Seated legs beneath desk -->
+          <path d="M1054 169c-4 12-12 24-24 31l-15 8 4 8h48l18-22-5-25zm49 0 5 25 20 13 22 1 3-8-18-8-13-23z" fill="#020617" stroke="#3B82F6" stroke-width="2"/>
+        </g>
+
+        <!-- Desk -->
+        <path d="M978 177h216l-7 9H985z" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
+        <path d="M991 186h190v34H991z" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+        <path d="M1000 190v25m172-25v25" stroke="#3B82F6" stroke-width="1" opacity=".52"/>
+
+        <!-- Open laptop with subtle powered-on screen rim pulse -->
+        <rect x="1012" y="122" width="91" height="43" rx="3.5" fill="#020617" stroke="#60A5FA" stroke-width="2"/>
+        <rect x="1017" y="127" width="81" height="33" rx="1.5" fill="#1E293B" stroke="#334155" stroke-width="1" opacity=".95"/>
+        <path d="M1018 128h79" stroke="#00B9FF" stroke-width="1.4" opacity=".6">
+          <animate attributeName="opacity" values=".35;.92;.35" dur="2.6s" repeatCount="indefinite"/>
+        </path>
+        <g transform="translate(474 64) scale(.55)" fill="#F8FAFC">
+          <path d="M1058 138c-3-2-8-2-10 1-3 3-3 8-1 13 2 4 4 7 7 7 2 0 3-1 5-1s3 1 5 1c3 0 6-5 7-10-4-1-5-5-1-8-3-4-7-5-12-3z"/>
+          <circle cx="1068" cy="142" r="2.7" fill="#1E293B"/>
+          <path d="M1059 136c1-3 4-5 7-5 0 3-2 5-5 6z"/>
+        </g>
+        <path d="M1004 165h108l9 9h-126z" fill="#334155" stroke="#60A5FA" stroke-width="1.5"/>
+        <path d="M1016 168h84m-77 3h69m-61 3h54" stroke="#F8FAFC" stroke-width=".8" opacity=".52"/>
+
+        <!-- Luffy action figure seated cleanly on the right side of the desk -->
+        <g id="about-luffy-figure" transform="translate(19 1.5)" stroke="#0F172A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-label="Small Luffy action figure with straw hat, red vest, blue shorts, and cheek scar">
+          <ellipse cx="1150" cy="176" rx="13" ry="1.8" fill="#020617" opacity=".48" stroke="none"/>
+          <!-- Shorts, legs, and sandals -->
+          <path d="M1145 161h10l2 11h-14z" fill="#2563EB"/>
+          <path d="M1146 170v4m8-4v4" fill="none" stroke="#F8FAFC" stroke-width="2.2"/>
+          <path d="M1144 173h5l1 2h-7zm8 0h5l1 2h-7z" fill="#F59E0B"/>
+          <!-- Upper body subtle bob like a collectible bobblehead -->
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-1.2 1150 161;1.2 1150 161;-1.2 1150 161" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.8s" repeatCount="indefinite"/>
+            <!-- Open red vest + gold buttons + subtle chest X -->
+            <path d="M1142 146q8-4 16 0l3 16h-22z" fill="#EF4444"/>
+            <path d="M1148 146v15m5-14v13" fill="none" stroke="#F8FAFC" stroke-width="1.5"/>
+            <circle cx="1150" cy="151" r=".85" fill="#FDE68A" stroke="none"/>
+            <circle cx="1150" cy="156" r=".85" fill="#FDE68A" stroke="none"/>
+            <!-- Arms -->
+            <path d="M1142 148l-5 8 4 2m17-10 5 8-4 2" fill="none" stroke="#C9A58C" stroke-width="2.4"/>
+            <!-- Head -->
+            <circle cx="1150" cy="137" r="8.5" fill="#F2C7A5" stroke="#0F172A"/>
+            <!-- Dark messy hair -->
+            <path d="M1142 136q1-9 8-10 7 0 9 9l-3 2-2-5-5 3-4-2-2 4z" fill="#1E293B"/>
+            <!-- Iconic straw hat + red ribbon -->
+            <path d="M1142 130q1-11 9-12 9 1 10 12 8 1 9 4-18 4-36 0 1-3 8-4z" fill="#FACC15" stroke="#0F172A"/>
+            <path d="M1143 130q8-3 17 0" fill="none" stroke="#EF4444" stroke-width="2.2"/>
+            <!-- Eyes, iconic left-cheek scar & wide grin -->
+            <path d="M1146 138h1m7 0h1" stroke="#0F172A" stroke-width="1.5"/>
+            <path d="M1152.5 140.2l2 .6m-1-.9-.2 1.2" stroke="#7F1D1D" stroke-width=".6" stroke-linecap="round"/>
+            <path d="M1146.5 141.6q3.5 2.8 7 0" fill="none" stroke="#7F1D1D" stroke-width="1"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Takeaway coffee cup with curling steam on left side of desk -->
+      <g>
+        <ellipse cx="991" cy="177" rx="13" ry="2.2" fill="#020617" opacity=".48"/>
+        <path d="M981 152h20l-2 22q-8 3-16 0z" fill="#F8FAFC" stroke="#60A5FA" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M982 154h18l-1.7 19q-7.3 2.3-14.6 0z" fill="#6F3E24"/>
+        <path d="M982 159h18l-.7 8h-16.6z" fill="#7C4A2D"/>
+        <path d="M981 152q10-3 20 0" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+        <g id="about-steam" fill="none" stroke="#A5F3FC" stroke-width="2" stroke-linecap="round">
+          <path d="M983 148c-5-6 5-8 0-15m9 15c-5-5 5-6 0-11m9 15c-5-6 5-8 0-15"/>
+          <animateTransform attributeName="transform" type="translate" values="0 0;2 -7;-1 -14;1 -22;0 0" keyTimes="0;.25;.5;.75;1" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".1;.9;.52;0;.1" keyTimes="0;.2;.55;.85;1" dur="2.6s" repeatCount="indefinite"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== THOUGHT CLOUD (6 CYCLING TOPICS) ==================== -->
+    <g id="about-thought-panel">
+      <!-- Staggered glowing thought dots -->
+      <circle cx="234" cy="70" r="1.6" fill="#60A5FA">
+        <animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="246" cy="62" r="2.2" fill="#3B82F6">
+        <animate attributeName="opacity" values=".3;1;.3" begin=".25s" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="259" cy="56" r="2.8" fill="#00B9FF">
+        <animate attributeName="opacity" values=".3;1;.3" begin=".5s" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Cloud body with gentle pulsing border -->
+      <path transform="translate(-8 -18) translate(310 78) scale(1.22) translate(-310 -78)" d="M294 104c-8 0-14-5-14-12 0-6 4-11 10-12-2-9 4-16 13-16 4-9 16-11 22-3 9-2 16 5 14 14 6 2 9 7 8 13-1 9-7 16-16 16z" fill="#0B1324" fill-opacity=".95" stroke="#60A5FA" stroke-width="1.5">
+        <animate attributeName="stroke" values="#3B82F6;#00B9FF;#60A5FA;#3B82F6" dur="6s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Topic 1: AI -->
+      <g transform="translate(307 56)">
+        <g fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.74)">
+          <path d="M-6-7v-3h12v3M-10-4h20v13h-20zM-13 0h3m20 0h3M-5 1h.1m10 0h.1M-3 5h6"/>
+        </g>
+        <text x="0" y="25" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" text-anchor="middle">AI</text>
+        <animate attributeName="opacity" values="0;.45;.08;.88;1;1;.55;.9;.12;0;0" keyTimes="0;.003;.006;.01;.014;.153;.156;.159;.163;.167;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;2.5 0;-3 0;1.5 0;0 0;0 0;3 0;-3 0;2 0;0 0;0 0" keyTimes="0;.003;.006;.01;.014;.153;.156;.159;.163;.167;1" dur="12s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Topic 2: Cloud -->
+      <g transform="translate(307 56)" opacity="0">
+        <g fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.74)">
+          <path d="M-10 7h20a7 7 0 0 0 0-14 10 10 0 0 0-19 3 6 6 0 0 0-1 11z"/>
+        </g>
+        <text x="0" y="25" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Cloud</text>
+        <animate attributeName="opacity" values="0;0;.45;.08;.88;1;1;.55;.9;.12;0;0" keyTimes="0;.167;.17;.173;.177;.181;.319;.322;.325;.329;.333;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 0;2.5 0;-3 0;1.5 0;0 0;0 0;3 0;-3 0;2 0;0 0;0 0" keyTimes="0;.167;.17;.173;.177;.181;.319;.322;.325;.329;.333;1" dur="12s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Topic 3: Games -->
+      <g transform="translate(307 56)" opacity="0">
+        <g fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.74)">
+          <path d="M-11-5h22l4 13q1 5-4 5l-6-5h-10l-6 5q-5 0-4-5zM-6 0v5m-2-2h4m10-1h.1m5 3h.1"/>
+        </g>
+        <text x="0" y="25" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Games</text>
+        <animate attributeName="opacity" values="0;0;.45;.08;.88;1;1;.55;.9;.12;0;0" keyTimes="0;.333;.336;.339;.343;.347;.486;.489;.492;.496;.5;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 0;2.5 0;-3 0;1.5 0;0 0;0 0;3 0;-3 0;2 0;0 0;0 0" keyTimes="0;.333;.336;.339;.343;.347;.486;.489;.492;.496;.5;1" dur="12s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Topic 4: Movies -->
+      <g transform="translate(307 56)" opacity="0">
+        <g fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.74)">
+          <rect x="-11" y="-8" width="22" height="16" rx="2"/>
+          <path d="M-6-8v16m12-16v16M-2-4l5 4-5 4z"/>
+        </g>
+        <text x="0" y="25" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Movies</text>
+        <animate attributeName="opacity" values="0;0;.45;.08;.88;1;1;.55;.9;.12;0;0" keyTimes="0;.5;.503;.506;.51;.514;.653;.656;.659;.663;.667;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 0;2.5 0;-3 0;1.5 0;0 0;0 0;3 0;-3 0;2 0;0 0;0 0" keyTimes="0;.5;.503;.506;.51;.514;.653;.656;.659;.663;.667;1" dur="12s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Topic 5: Songs -->
+      <g transform="translate(307 56)" opacity="0">
+        <g fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.74)">
+          <path d="M3-10v15a5 5 0 1 1-3-5m3-8 9-2v5l-9 2"/>
+        </g>
+        <text x="0" y="25" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Songs</text>
+        <animate attributeName="opacity" values="0;0;.45;.08;.88;1;1;.55;.9;.12;0;0" keyTimes="0;.667;.67;.673;.677;.681;.819;.822;.825;.829;.833;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 0;2.5 0;-3 0;1.5 0;0 0;0 0;3 0;-3 0;2 0;0 0;0 0" keyTimes="0;.667;.67;.673;.677;.681;.819;.822;.825;.829;.833;1" dur="12s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Topic 6: Books -->
+      <g transform="translate(307 56)" opacity="0">
+        <g fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.74)">
+          <path d="M-11-9h8q3 0 3 3v15q0-3-3-3h-8zM11-9H3q-3 0-3 3v15q0-3 3-3h8zM0-6v15"/>
+        </g>
+        <text x="0" y="25" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Books</text>
+        <animate attributeName="opacity" values="0;0;.45;.08;.88;1;1;.55;.9;.12;0" keyTimes="0;.833;.836;.839;.843;.847;.986;.989;.992;.996;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 0;2.5 0;-3 0;1.5 0;0 0;0 0;3 0;-3 0;2 0;0 0" keyTimes="0;.833;.836;.839;.843;.847;.986;.989;.992;.996;1" dur="12s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- ==================== PUPPY AT BOTTOM LEFT ==================== -->
+    <g id="about-puppy" transform="translate(26 190)">
+      <g transform="translate(36 0) scale(-1 1)">
+        <ellipse cx="17" cy="25" rx="15" ry="2.5" fill="#020617" opacity=".44"/>
+        <path d="M9 17c5-7 17-7 23 0l-1 8H8z" fill="#D6A878" stroke="#60A5FA" stroke-width="1.5"/>
+        <!-- Energetic wagging tail -->
+        <g>
+          <path d="M27 17c4-2 6-5 7-8 4 1 5 5 2 8l-5 4z" fill="#C08457" stroke="#60A5FA" stroke-width="1.2"/>
+          <animateTransform attributeName="transform" type="rotate" values="0 29 18;18 29 18;-10 29 18;0 29 18" keyTimes="0;.33;.66;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1" dur=".52s" repeatCount="indefinite"/>
+        </g>
+        <!-- Tilting head -->
+        <g id="about-puppy-head">
+          <animateTransform attributeName="transform" type="rotate" values="0 7 15;-10 7 15;0 7 15;7 7 15;0 7 15" keyTimes="0;.28;.52;.78;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" dur="2.6s" repeatCount="indefinite"/>
+          <path d="M1 11C-2 7 0 2 4 4l4 7zM8 10c1-5 5-7 8-4l-3 7z" fill="#C08457" stroke="#60A5FA" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M2 8q0-3 2-3l2 4zm8 0q2-3 4-2l-2 4z" fill="#F0AB9A"/>
+          <circle cx="7" cy="15" r="8" fill="#F8FAFC" stroke="#60A5FA" stroke-width="1.5"/>
+          <path d="M1 17q4-5 9-1 2 2 1 5-5 3-10-1z" fill="#D6A878"/>
+          <circle cx="4" cy="13" r="1" fill="#0F172A"/>
+          <ellipse cx="0" cy="17" rx="1.8" ry="1.3" fill="#0F172A"/>
+          <!-- Closed smile vs cute happy bark with pink tongue -->
+          <path d="M0 19q3 3 6 0" fill="none" stroke="#0F172A" stroke-width=".9" stroke-linecap="round">
+            <animate attributeName="opacity" values="1;0;1;0;1;1" keyTimes="0;.25;.38;.66;.79;1" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/>
+          </path>
+          <path d="M0 18q3 1 6 0v4q-3 3-6 0z" fill="#FB7185" stroke="#0F172A" stroke-width=".7" opacity="0">
+            <animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;.25;.38;.66;.79;1" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/>
+          </path>
+          <path d="M-3 11l-3-2m3 6h-4" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;.25;.38;.66;.79;1" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M8 21q4 3 8 0" fill="none" stroke="#60A5FA" stroke-width="2"/>
+        <path d="M11 23v5m12-5v5" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+        <path d="M11 24v4m12-4v4" stroke="#60A5FA" stroke-width=".8" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Humanized floating accents: tiny music note from earbuds & subtle code braces -->
+    <g transform="translate(49 82)" fill="none" stroke="#7DD3FC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 0v8M2 0l5-1.6v7"/>
+      <circle cx="0" cy="8.5" r="1.8" fill="#7DD3FC" stroke="none"/>
+      <circle cx="5" cy="7" r="1.8" fill="#7DD3FC" stroke="none"/>
+      <animate attributeName="opacity" values="0;.88;.65;0" keyTimes="0;.22;.72;1" dur="3.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" additive="sum" values="0 4;2 -3;-1 -9;0 -12" keyTimes="0;.35;.72;1" dur="3.6s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(294 152)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#93C5FD" text-anchor="middle">
+      <text x="0" y="4">{}</text>
+      <animate attributeName="opacity" values=".18;.78;.18" begin=".9s" dur="3.4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Crisp outer card stroke -->
+  <rect x="6.6" y="6.6" width="346.8" height="226.8" rx="17.4" fill="none" stroke="url(#about-border)" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="plans-title plans-desc">
+  <title id="plans-title">Glitch Plans</title>
+  <desc id="plans-desc">THE PLAN: BUILD &amp; GROW — STATUS: SHIPPING. A chibi developer plans AI-powered apps, cloud and DevOps learning, full-stack projects with CI/CD, and future collaborations. A Zuko action figure sits on the right side of the desk beneath a glowing idea bulb.</desc>
+
+  <defs>
+    <linearGradient id="plans-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1324"/>
+      <stop offset=".55" stop-color="#070D1B"/>
+      <stop offset="1" stop-color="#070B18"/>
+    </linearGradient>
+
+    <linearGradient id="plans-panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101C32"/>
+      <stop offset="1" stop-color="#13132C"/>
+    </linearGradient>
+
+    <linearGradient id="plans-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00C8FF"/>
+      <stop offset="1" stop-color="#8B7BFF"/>
+    </linearGradient>
+
+    <linearGradient id="plans-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00C8FF" stop-opacity=".48"/>
+      <stop offset=".5" stop-color="#1E293B" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8B7BFF" stop-opacity=".45"/>
+    </linearGradient>
+
+    <radialGradient id="plans-stage-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#070D1B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="plans-screen-aura" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00C8FF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#00C8FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="plans-bulb-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FACC15" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="plans-aurora-right" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8B7BFF" stop-opacity=".14"/>
+      <stop offset=".6" stop-color="#4C1D95" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#070D1B" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="plans-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".75" fill="#93C5FD" fill-opacity=".13"/>
+      <circle cx="13" cy="13" r=".55" fill="#A78BFA" fill-opacity=".08"/>
+    </pattern>
+
+    <clipPath id="plans-screen-clip">
+      <rect x="4" y="4" width="752" height="352" rx="20"/>
+    </clipPath>
+
+    <clipPath id="plans-title-slice">
+      <rect x="18" y="15" width="268" height="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card shell -->
+  <g clip-path="url(#plans-screen-clip)">
+    <rect x="4" y="4" width="752" height="352" rx="20" fill="url(#plans-bg)"/>
+    <rect x="4" y="4" width="752" height="352" rx="20" fill="url(#plans-dots)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M-20 74C160 28 340 112 520 64C640 32 710 68 780 42" stroke="#00C8FF" stroke-width="1" opacity=".055"/>
+      <path d="M-20 326C180 286 370 356 560 314C660 292 720 320 780 298" stroke="#8B7BFF" stroke-width=".9" opacity=".05"/>
+    </g>
+
+    <!-- Soft ambient aurora lighting (no horizontal scan sweep) -->
+    <circle cx="144" cy="200" r="142" fill="url(#plans-stage-glow)">
+      <animate attributeName="opacity" values=".75;1;.75" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse cx="640" cy="70" rx="185" ry="140" fill="url(#plans-aurora-right)">
+      <animate attributeName="opacity" values=".6;1;.6" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Header bar -->
+    <path d="M22 46H738" stroke="#1E293B"/>
+    <path d="M22 46H212" stroke="url(#plans-accent)" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="24" y="30" fill="#7DDFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2">THE PLAN: BUILD &amp; GROW</text>
+    <g clip-path="url(#plans-title-slice)">
+      <text x="27" y="30" fill="#00C8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2" opacity="0">THE PLAN: BUILD &amp; GROW
+        <animate attributeName="x" values="27;27;33;19;27;27" keyTimes="0;.76;.79;.82;.85;1" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;.78;.18;0;0" keyTimes="0;.76;.79;.82;.85;1" dur="4.4s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Header live status pill (dot locked cleanly beside label) -->
+    <g>
+      <rect x="602" y="14" width="136" height="22" rx="11" fill="#0C172B" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="615" cy="25" r="3" fill="#22D3EE">
+        <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="615" cy="25" r="5" fill="none" stroke="#22D3EE" stroke-width=".9" opacity="0">
+        <animate attributeName="r" values="3;8" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".65;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="625" y="29" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.1">STATUS: SHIPPING</text>
+    </g>
+
+    <!-- ==================== LEFT STAGE: CHIBI PLANNER + ZUKO + IDEA BULB ==================== -->
+    <g id="plans-chibi-stage">
+      <!-- Blueprint drafting frame & animated idea-circuit trace (replaces circular radar) -->
+      <g id="plans-blueprint-frame">
+        <rect x="34" y="84" width="220" height="214" rx="14" fill="#0B1528" fill-opacity=".55" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="4 5"/>
+        <!-- Corner L-brackets -->
+        <g fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" opacity=".68">
+          <path d="M34 100v-10a6 6 0 0 1 6-6h10M238 84h10a6 6 0 0 1 6 6v10M34 282v10a6 6 0 0 0 6 6h10M238 298h10a6 6 0 0 0 6-6v-10"/>
+        </g>
+        <!-- Subtle ruler ticks along left edge -->
+        <path d="M34 128h5M34 152h3M34 176h5M34 200h3M34 224h5M34 248h3M34 272h5" stroke="#60A5FA" stroke-width="1" opacity=".32"/>
+        <!-- Faint blueprint header tag -->
+        <text x="48" y="101" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.4">DRAFT // 01</text>
+        <!-- Animated dashed idea trace curving toward the lightbulb -->
+        <path d="M188 188C214 166 218 134 196 102" fill="none" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="3 6" opacity=".48">
+          <animate attributeName="stroke-dashoffset" values="0;-36" dur="2.8s" repeatCount="indefinite"/>
+        </path>
+        <!-- Small target node at right edge leading into Quests panel -->
+        <path d="M254 192h28" stroke="#00C8FF" stroke-width="1" stroke-dasharray="2 4" opacity=".5">
+          <animate attributeName="stroke-dashoffset" values="0;-12" dur="2s" repeatCount="indefinite"/>
+        </path>
+        <circle cx="254" cy="192" r="2.2" fill="#00C8FF" opacity=".75"/>
+      </g>
+
+      <!-- Steady anchored ground shadow -->
+      <ellipse cx="144" cy="292" rx="94" ry="6.5" fill="#020617" opacity=".46"/>
+
+      <!-- Laptop ambient aura -->
+      <ellipse cx="122" cy="222" rx="58" ry="28" fill="url(#plans-screen-aura)">
+        <animate attributeName="opacity" values=".55;.9;.55" dur="3s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Centered chibi & desk (original desk center 1086 -> x=144) -->
+      <g transform="translate(144 202) scale(.96) translate(-1086 -136)">
+        <g id="plans-chibi-hacker" aria-label="Chibi developer planning at a laptop as an idea lightbulb glows overhead">
+          <!-- Gentle breathing float for character -->
+          <g>
+            <animateTransform attributeName="transform" type="translate" values="0 0;0 -3.2;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.2s" repeatCount="indefinite"/>
+
+            <!-- Neck -->
+            <path d="M1065 112c8 6 22 6 30 0l5 18h-40z" fill="#c9a58c" stroke="#3B82F6" stroke-width="1.5"/>
+
+            <!-- Head with attentive upward tilt toward the lightbulb & blink/aha cycle -->
+            <g id="plans-chibi-head">
+              <animateTransform attributeName="transform" type="rotate" values="-1.2 1080 112;3 1080 112;-1.2 1080 112" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.2s" repeatCount="indefinite"/>
+
+              <g transform="translate(0 -9)">
+                <path d="M1034 104C1025 61 1044 35 1081 31c39 0 58 28 48 73l-9 23h-77z" fill="#0F172A" stroke="#60A5FA" stroke-width="2"/>
+                <path d="M1043 65c8-29 60-38 81-8l13 13c-32-8-61-7-103 3z" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
+                <path d="M1040 69c28-10 69-13 105-2l-2 8c-35-5-68-3-103 4z" fill="#020617" stroke="#3B82F6" stroke-width="1.5" opacity=".84"/>
+
+                <!-- Face -->
+                <path d="M1048 76c12-12 55-14 68 0l5 29c-4 17-16 26-38 26-23 0-35-12-39-27z" fill="#c9a58c" stroke="#3B82F6" stroke-width="1.5"/>
+
+                <!-- Soft rosy cheeks -->
+                <ellipse cx="1057" cy="110" rx="6" ry="3.2" fill="#FB7185" opacity=".28"/>
+                <ellipse cx="1107" cy="110" rx="6" ry="3.2" fill="#FB7185" opacity=".28"/>
+
+                <!-- Open sparkling eyes -->
+                <g opacity="1">
+                  <ellipse cx="1062" cy="99" rx="4.4" ry="5.1" fill="#020617"/>
+                  <ellipse cx="1100" cy="99" rx="4.4" ry="5.1" fill="#020617"/>
+                  <circle cx="1063.6" cy="97.2" r="1.6" fill="#F8FAFC"/>
+                  <circle cx="1101.6" cy="97.2" r="1.6" fill="#F8FAFC"/>
+                  <circle cx="1060.6" cy="101.2" r=".9" fill="#93C5FD"/>
+                  <circle cx="1098.6" cy="101.2" r=".9" fill="#93C5FD"/>
+                  <animate attributeName="opacity" values="1;0;1;0;1;1" keyTimes="0;.38;.42;.68;.92;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/>
+                </g>
+
+                <!-- Happy aha-moment closed eyes (^ ^) -->
+                <g opacity="0" fill="none" stroke="#020617" stroke-width="3.4" stroke-linecap="round">
+                  <path d="M1055 100q7-6 14 0m24 0q7-6 14 0"/>
+                  <animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;.38;.42;.68;.92;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/>
+                </g>
+
+                <!-- Smile -->
+                <path d="M1073 118q9 6.5 18 0" fill="none" stroke="#020617" stroke-width="2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Wired earbuds -->
+              <ellipse cx="1038" cy="78" rx="6" ry="9" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+              <ellipse cx="1124" cy="78" rx="6" ry="9" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+              <path d="M1038 73v8m-2-5v5m86-8v8m2-5v5" stroke="#F8FAFC" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+              <path d="M1038 87c1 12-2 19-10 25-8 6-12 12-12 23v16" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M1038 87c1 12-2 19-10 25-8 6-12 12-12 23v16" fill="none" stroke="#60A5FA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/>
+            </g>
+
+            <!-- Torso & Hoodie -->
+            <path d="M1045 128c20-11 53-12 73 0l18 44h-108z" fill="#0F172A" stroke="#60A5FA" stroke-width="2"/>
+            <path d="M1052 129l28 22 29-22 11 39h-82z" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+            <path d="M1080 151v16m-11-16 11 9 12-9" fill="none" stroke="#3B82F6" stroke-width="2" opacity=".75"/>
+
+            <!-- Left arm -->
+            <path d="M1050 140c-12 8-23 19-31 29" fill="none" stroke="#60A5FA" stroke-width="17" stroke-linecap="round"/>
+            <path d="M1050 140c-12 8-23 19-31 29" fill="none" stroke="#1E293B" stroke-width="11" stroke-linecap="round"/>
+
+            <!-- Smooth spline-eased thinking arm -->
+            <g id="plans-thinking-arm">
+              <animateTransform attributeName="transform" type="rotate" values="0 1118 139;-4.5 1118 139;1.5 1118 139;0 1118 139" keyTimes="0;.4;.72;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1" dur="3.4s" repeatCount="indefinite"/>
+              <path d="M1118 139c-9-7-15-15-22-22" fill="none" stroke="#60A5FA" stroke-width="21" stroke-linecap="round"/>
+              <path d="M1118 139c-9-7-15-15-22-22" fill="none" stroke="#1E293B" stroke-width="14" stroke-linecap="round"/>
+              <path d="M1097 119c-5-2-8-6-7-10l2-5c1-2 4-2 5 0l2 4 1-7c0-2 3-3 4-1l1 7 2-4c1-2 4-1 4 1l-1 8c-1 5-5 8-10 8z" fill="#c9a58c" stroke="#60A5FA" stroke-width="1.8" stroke-linejoin="round"/>
+            </g>
+          </g>
+
+          <!-- Seated legs -->
+          <path d="M1054 169c-4 12-12 24-24 31l-15 8 4 8h48l18-22-5-25zm49 0 5 25 20 13 22 1 3-8-18-8-13-23z" fill="#020617" stroke="#3B82F6" stroke-width="2"/>
+
+          <!-- Desk -->
+          <path d="M978 177h216l-7 9H985z" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
+          <path d="M991 186h190v34H991z" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+          <path d="M1000 190v25m172-25v25" stroke="#3B82F6" stroke-width="1" opacity=".52"/>
+
+          <!-- Open laptop with glowing top rim -->
+          <rect x="1012" y="122" width="91" height="43" rx="3.5" fill="#020617" stroke="#60A5FA" stroke-width="2"/>
+          <rect x="1017" y="127" width="81" height="33" rx="1.5" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+          <path d="M1018 128h79" stroke="#00C8FF" stroke-width="1.4" opacity=".6">
+            <animate attributeName="opacity" values=".35;.92;.35" dur="2.8s" repeatCount="indefinite"/>
+          </path>
+          <g transform="translate(474 64) scale(.55)" fill="#F8FAFC">
+            <path d="M1058 138c-3-2-8-2-10 1-3 3-3 8-1 13 2 4 4 7 7 7 2 0 3-1 5-1s3 1 5 1c3 0 6-5 7-10-4-1-5-5-1-8-3-4-7-5-12-3z"/>
+            <circle cx="1068" cy="142" r="2.7" fill="#1E293B"/>
+            <path d="M1059 136c1-3 4-5 7-5 0 3-2 5-5 6z"/>
+          </g>
+          <path d="M1004 165h108l9 9h-126z" fill="#334155" stroke="#60A5FA" stroke-width="1.5"/>
+          <path d="M1016 168h84m-77 3h69m-61 3h54" stroke="#F8FAFC" stroke-width=".8" opacity=".52"/>
+
+          <!-- Zuko action figure seated cleanly on right side of desk -->
+          <g id="plans-zuko-figure" transform="translate(1148 132)" aria-label="Small Zuko action figure in red Fire Nation armor with dark hair, topknot, and eye scar">
+            <ellipse cx="14" cy="44" rx="14" ry="2" fill="#020617" opacity=".52"/>
+            <!-- Subtle warm Fire Nation ember rising beside Zuko -->
+            <g fill="#FB923C">
+              <circle cx="29" cy="18" r="1.4" opacity="0">
+                <animate attributeName="cy" values="24;10;2" dur="2.6s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;.85;0" dur="2.6s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="25" cy="22" r="1" fill="#FACC15" opacity="0">
+                <animate attributeName="cy" values="26;14;6" begin="1.2s" dur="2.6s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;.75;0" begin="1.2s" dur="2.6s" repeatCount="indefinite"/>
+              </circle>
+            </g>
+            <!-- Subtle bobble-sway on torso & head -->
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="-1.1 14 40;1.1 14 40;-1.1 14 40" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="4s" repeatCount="indefinite"/>
+              <!-- Topknot & hair -->
+              <path d="M9 8c-2-6 1-10 6-10 5 0 8 4 6 10l-4 3H9z" fill="#111827" stroke="#60A5FA" stroke-width="1.2"/>
+              <path d="M9 8c-3 2-4 7-2 13 2 4 4 6 8 6s7-3 8-8l-1-9c-4-4-9-5-13-2z" fill="#E8B99A" stroke="#60A5FA" stroke-width="1.2"/>
+              <path d="M8 9c2-5 10-7 16-3l-1 5c-3-2-6-2-9-1l-4 6-4-1z" fill="#111827"/>
+              <!-- Eyes & iconic scar -->
+              <path d="M11 14h3m5 0h2" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M18 8l3 3-2 3 3 3" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M12 20q3 2 6 0" fill="none" stroke="#7F1D1D" stroke-width="1" stroke-linecap="round"/>
+              <!-- Red Fire Nation armor with gold trim -->
+              <path d="M8 25l-5 14h23l-5-14-6 3z" fill="#991B1B" stroke="#60A5FA" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M9 25l5 6 2 8h-5l-4-12zm11 0-5 6-2 8h5l4-12z" fill="#7F1D1D" stroke="#FBBF24" stroke-width="1" stroke-linejoin="round"/>
+              <path d="M14 30l2 2 2-2" fill="none" stroke="#FDE68A" stroke-width="1.1"/>
+            </g>
+            <!-- Boots anchored flat -->
+            <path d="M9 37h5v4H7q0-2 2-4zm7 0h5l3 4h-8z" fill="#111827" stroke="#60A5FA" stroke-width=".9" stroke-linejoin="round"/>
+          </g>
+
+          <!-- Glowing idea lightbulb above character -->
+          <g transform="translate(1134 10)" stroke-linecap="round" stroke-linejoin="round">
+            <circle r="22" fill="url(#plans-bulb-glow)">
+              <animate attributeName="r" values="18;28;18" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="2.5s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values=".55;1;.55" dur="2.5s" repeatCount="indefinite"/>
+            </circle>
+            <g>
+              <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="2.5s" repeatCount="indefinite"/>
+              <path d="M-6 0a6 6 0 1 1 12 0c0 2-2 4-3 6h-6c-1-2-3-4-3-6z" fill="#FEF3C7" stroke="#FACC15" stroke-width="1.8"/>
+              <path d="M-3 8h6m-5 3h4" stroke="#FDE68A" stroke-width="1.5"/>
+              <path d="M-2-12v-4m-11 5-3-3m22 3 3-3m-19 11h-4m26 0h-4" fill="none" stroke="#FDE68A" stroke-width="1.6" opacity=".25">
+                <animate attributeName="opacity" values=".18;1;.25;.85;.18" keyTimes="0;.2;.45;.72;1" dur="2.5s" repeatCount="indefinite"/>
+              </path>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Humanized floating accents: subtle RPG +1 XP float & drifting Zuko ember -->
+      <g transform="translate(60 74)">
+        <text x="0" y="0" text-anchor="middle" fill="#7DDFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">+1</text>
+        <animate attributeName="opacity" values="0;.9;.65;0" keyTimes="0;.2;.7;1" dur="3.4s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 4;0 -3;0 -10;0 -14" keyTimes="0;.3;.7;1" dur="3.4s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="242" cy="118" r="2.2" fill="#FB923C">
+        <animate attributeName="cy" values="124;110;96" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.88;0" dur="3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ==================== RIGHT PANEL: CURRENT QUESTS ==================== -->
+    <rect x="282" y="62" width="456" height="274" rx="16" fill="url(#plans-panel)" stroke="#2A3D59" stroke-width="1.2">
+      <animate attributeName="stroke" values="#2A3D59;#386890;#534287;#2A3D59" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Panel top bar -->
+    <text x="304" y="92" fill="#F2F6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.6">CURRENT QUESTS</text>
+    <rect x="646" y="75" width="70" height="21" rx="10.5" fill="#0A1426" stroke="#2D4364" stroke-width="1"/>
+    <text x="681" y="89" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1">3 QUESTS</text>
+    <path d="M302 108H718" stroke="#24354F"/>
+
+    <!-- Subtle scanning beam down quests panel -->
+    <path d="M304 110H716" stroke="url(#plans-accent)" stroke-width="1.2" opacity="0">
+      <animate attributeName="d" values="M304 110H716;M304 304H716;M304 110H716" keyTimes="0;.5;1" dur="7.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.22;.08;0" keyTimes="0;.15;.8;1" dur="7.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Quest cards with sequential highlight & left indicator bar -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Inter, Arial, sans-serif">
+      <!-- Quest 1 -->
+      <rect x="296" y="120" width="428" height="54" rx="10" fill="#00C8FF" opacity="0">
+        <animate attributeName="opacity" values="0;.13;.05;0;0" keyTimes="0;.08;.22;.33;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="296" y="130" width="3" height="34" rx="1.5" fill="#00C8FF" opacity=".25">
+        <animate attributeName="opacity" values=".25;1;.45;.25;.25" keyTimes="0;.08;.22;.33;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="309" y="133" width="22" height="22" rx="6" fill="#00C8FF" fill-opacity=".14" stroke="#38D9FF" stroke-width="1.1"/>
+      <text x="320" y="148" text-anchor="middle" fill="#7DDFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">&gt;_</text>
+      <text x="344" y="144" fill="#7DDFFF" font-size="12" font-weight="700" letter-spacing="1.2">LEVELING UP</text>
+      <text x="344" y="164" fill="#E6EEF9" font-size="13.5">AI Apps + Cloud Infra + DevOps</text>
+
+      <path d="M304 180H716" stroke="#22324B"/>
+
+      <!-- Quest 2 -->
+      <rect x="296" y="185" width="428" height="54" rx="10" fill="#9B8CFF" opacity="0">
+        <animate attributeName="opacity" values="0;.13;.05;0;0" keyTimes="0;.08;.22;.33;1" dur="9s" begin="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="296" y="195" width="3" height="34" rx="1.5" fill="#A78BFA" opacity=".25">
+        <animate attributeName="opacity" values=".25;1;.45;.25;.25" keyTimes="0;.08;.22;.33;1" dur="9s" begin="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="309" y="198" width="22" height="22" rx="6" fill="#9B8CFF" fill-opacity=".14" stroke="#A78BFA" stroke-width="1.1"/>
+      <text x="320" y="213" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">&gt;_</text>
+      <text x="344" y="209" fill="#C4B5FD" font-size="12" font-weight="700" letter-spacing="1.2">BUILDING</text>
+      <text x="344" y="229" fill="#E6EEF9" font-size="13.5">Full-Stack Projects + CI/CD</text>
+
+      <path d="M304 245H716" stroke="#22324B"/>
+
+      <!-- Quest 3 -->
+      <rect x="296" y="250" width="428" height="54" rx="10" fill="#00C8FF" opacity="0">
+        <animate attributeName="opacity" values="0;.13;.05;0;0" keyTimes="0;.08;.22;.33;1" dur="9s" begin="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="296" y="260" width="3" height="34" rx="1.5" fill="#38BDF8" opacity=".25">
+        <animate attributeName="opacity" values=".25;1;.45;.25;.25" keyTimes="0;.08;.22;.33;1" dur="9s" begin="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="309" y="263" width="22" height="22" rx="6" fill="#00C8FF" fill-opacity=".14" stroke="#38D9FF" stroke-width="1.1"/>
+      <text x="320" y="278" text-anchor="middle" fill="#7DDFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">&gt;_</text>
+      <text x="344" y="274" fill="#7DDFFF" font-size="12" font-weight="700" letter-spacing="1.2">STAY OPEN</text>
+      <text x="344" y="294" fill="#E6EEF9" font-size="13.5">Collabs, Freelance &amp; Dev Chats</text>
+    </g>
+
+    <!-- Panel footer bar -->
+    <path d="M304 313H716" stroke="#37325C"/>
+    <text x="304" y="329" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1">BUILD. BREAK. LEARN. REPEAT.</text>
+    <text x="716" y="329" text-anchor="end" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing=".8">// KEEP SHIPPING <tspan fill="#22D3EE">_<animate attributeName="opacity" values="1;0;1" keyTimes="0;.5;1" calcMode="discrete" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+
+    <!-- Subtle cyber glitch accent dashes -->
+    <g fill="none" stroke-linecap="square" pointer-events="none">
+      <path d="M410 97h28m198 183h42" stroke="#00C8FF" stroke-width="1.8" opacity="0">
+        <animate attributeName="stroke-dasharray" values="0 300;34 266;0 300" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.42;0;0" keyTimes="0;.26;.3;1" dur="4.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;8 0;-4 0;0 0" keyTimes="0;.3;.65;1" dur="4.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M18 162h44m-36 3h26M650 149h72m-54 3h40" stroke="#8B7BFF" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;.34;.08;0" keyTimes="0;.52;.56;1" dur="4.8s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-7 0;3 0;0 0" keyTimes="0;.33;.66;1" dur="4.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="4.6" y="4.6" width="750.8" height="350.8" rx="19.4" fill="none" stroke="url(#plans-border)" stroke-width="1.2"/>
+</svg>
