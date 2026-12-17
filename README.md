@@ -58,13 +58,13 @@ const wisdomFox = {
 
 <p>
   <br />
-  🦊 Curious at heart and loyal to the tools I trust<br />
-  🍜 Cooking ramen while shipping code is peak multitasking<br />
-  ☕ Coffee + debugging = locked in and loving the deep dive<br />
-  🐧 Linux > Windows. It just feels right, no debate<br />
-  🎮 Gaming taught me to respawn, explore, and try fresh routes<br />
-  📚 Good books and curated playlists are my cozy recharge era<br />
-  🍿 Series marathons and gripping films make every weekend iconic
+  🦊 Curious at heart, loyal to my stack, and keeping it real always<br />
+  🍜 Cooking ramen while shipping code is still my peak multitasking arc<br />
+  ☕ Coffee + debugging = locked in, zero panic, loving the deep dive<br />
+  🐧 Linux > Windows. It just feels right, no debate, pure comfort<br />
+  🎮 Gaming taught me to respawn, stay playful, and unlock fresh routes<br />
+  📚 Good books and curated playlists fuel my favorite cozy recharge era<br />
+  🍿 Series marathons and gripping films make every weekend feel iconic
 </p>
 
 <br clear="both" />
