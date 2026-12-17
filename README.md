@@ -39,16 +39,16 @@ const wisdomFox = {
 
 <img align="left" src="assets/svg/about-me-card.svg" width="340" alt="Chibi developer typing at a laptop, with a thought cloud cycling through topics, a pirate doll on the desk, and a puppy below." />
 
-<p>
-  &nbsp;&nbsp;&nbsp;🌍 <strong>Digital Nomad</strong>: Making the web brighter, one good vibe at a time<br />
-  &nbsp;&nbsp;&nbsp;🎨 <strong>UI Craftsman</strong>: Designing sleek interfaces with real polish and joyful flow<br />
-  &nbsp;&nbsp;&nbsp;☁️ <strong>Cloud Automator</strong>: Keeping workflows smooth so scaling feels effortless<br />
-  &nbsp;&nbsp;&nbsp;🔌 <strong>Electronics Tinkerer</strong>: Mixing DIY hardware with creative spark<br />
-  &nbsp;&nbsp;&nbsp;🧠 <strong>Lifelong Learner</strong>: Always down to ask bold questions and level up<br />
-  &nbsp;&nbsp;&nbsp;🧩 <strong>Problem Solver</strong>: Turning everyday plot twists into working solutions<br />
-  &nbsp;&nbsp;&nbsp;🎉 <strong>Energy Bringer</strong>: Fueling every sprint with fun and shared wins<br />
-  &nbsp;&nbsp;&nbsp;🔁 Build → break → learn. Zero ego when I look silly
-</p>
+<ul>
+  <li>🌍 <strong>Digital Nomad</strong>: Building a brighter web daily</li>
+  <li>🎨 <strong>UI Craftsman</strong>: Designing sleek, joyful user interfaces</li>
+  <li>☁️ <strong>Cloud Automator</strong>: Making scaling feel completely effortless</li>
+  <li>🔌 <strong>Electronics Tinkerer</strong>: Blending DIY hardware with creativity</li>
+  <li>🧠 <strong>Lifelong Learner</strong>: Always asking bold, curious questions</li>
+  <li>🧩 <strong>Problem Solver</strong>: Turning tricky twists into solutions</li>
+  <li>🎉 <strong>Energy Bringer</strong>: Fueling sprints with shared wins</li>
+  <li>🔁 Build, break, learn with zero ego</li>
+</ul>
 
 <br clear="both" />
 
@@ -56,16 +56,15 @@ const wisdomFox = {
 
 <img align="right" src="assets/svg/current-quests-card.svg" width="440" alt="Chibi developer planning AI apps, cloud infrastructure and DevOps; building full-stack projects with CI/CD; and staying open to collaborations, with an idea lightbulb glowing overhead." />
 
-<p>
-  <br />
-  🦊 Curious at heart and loyal to the tools I trust<br />
-  🍜 Cooking ramen while shipping code is peak multitasking<br />
-  ☕ Coffee + debugging = locked in and loving the deep dive<br />
-  🐧 Linux > Windows. It just feels right, no debate<br />
-  🎮 Gaming taught me to respawn, explore, and try fresh routes<br />
-  📚 Good books and curated playlists are my cozy recharge era<br />
-  🍿 Series marathons and gripping films make every weekend iconic
-</p>
+<ul>
+  <li>🦊 Curious heart, loyal to trusted tools</li>
+  <li>🍜 Cooking ramen while shipping clean code</li>
+  <li>☕ Coffee and debugging keep me locked in</li>
+  <li>🐧 Linux over Windows, no debate needed</li>
+  <li>🎮 Gaming inspires me to explore new routes</li>
+  <li>📚 Good books and playlists recharge me</li>
+  <li>🍿 Weekend marathons and gripping series rule</li>
+</ul>
 
 <br clear="both" />
 
